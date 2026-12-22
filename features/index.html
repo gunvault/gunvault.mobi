@@ -17,9 +17,6 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<base target="_blank">
 
-	<title class="pageTitle"></title>
-	<meta name="description" content="A firearm inventory.">
-
 	<link rel="shortcut icon" href="">
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 	<!-- Smart App Banner -->
@@ -31,20 +28,20 @@
 	<link rel="stylesheet" href="/main.css">
 	
 	<!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Features | gunvault.mobi</title>
+<title>Features | GunVault</title>
 <meta name="generator" content="Jekyll v3.10.0" />
 <meta property="og:title" content="Features" />
 <meta property="og:locale" content="en_US" />
-<meta name="description" content="Public website" />
-<meta property="og:description" content="Public website" />
+<meta name="description" content="See what GunVault does: gun, ammo and accessory inventory, range log, maintenance records, analytics, PDF reports and CSV exports." />
+<meta property="og:description" content="See what GunVault does: gun, ammo and accessory inventory, range log, maintenance records, analytics, PDF reports and CSV exports." />
 <link rel="canonical" href="https://gunvault.mobi/features/" />
 <meta property="og:url" content="https://gunvault.mobi/features/" />
-<meta property="og:site_name" content="gunvault.mobi" />
+<meta property="og:site_name" content="GunVault" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Features" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"Public website","headline":"Features","url":"https://gunvault.mobi/features/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"See what GunVault does: gun, ammo and accessory inventory, range log, maintenance records, analytics, PDF reports and CSV exports.","headline":"Features","url":"https://gunvault.mobi/features/"}</script>
 <!-- End Jekyll SEO tag -->
 
 </head>
@@ -67,11 +64,13 @@
 			
 			<div class="divider"></div>
 		</div>
-		<p class="headerName"></p>
+		<p class="headerName">GunVault</p>
 	</div>
 	<nav class="scroll">
 		<ul>
 			
+			
+				
 			
 				
 				<li><a href="/changelog/" target="_self">What's New</a></li>
@@ -466,7 +465,7 @@
       <h3>Reporting Tools</h3>
       <p>Your data shouldn't be trapped in the app.</p>
       <ul>
-        <li><strong>Insurance Reports:</strong> Generate professional PDF reports listing all firearms, serial numbers, and values. Perfect for declaring value to insurance agents or filing claims after theft/fire.</li>
+        <li><strong>Insurance Reports:</strong> Generate professional PDF reports listing all firearms, serial numbers, and values. Perfect for declaring value to insurance agents or filing claims after theft/fire. <a href="/gun-inventory-for-insurance/" target="_self">How to keep a gun inventory for insurance</a></li>
         <li><strong>Estate Planning:</strong> Create a clear, cataloged list of assets to help family members identify items and values in the future.</li>
         <li><strong>Inventory Manifests:</strong> Print physical checklists of your ammo and accessories to help with physical auditing and organizing your safe.</li>
       </ul>
@@ -646,12 +645,6 @@ $(function() {
 
             // Set favicon
             $('link[rel="shortcut icon"]').attr("href", appInfo.artworkUrl512);
-
-            // Set page title using the iOS app ID if it is not set manually in _config.yml
-            var $pageTitle = $(".pageTitle");
-            if ($.trim($($pageTitle).text()).length == 0) {
-                $($pageTitle).html(appInfo.trackName);
-            }
 
             // Set large app icon using the iOS app ID if it is not set manually in _config.yml
             var $appIconLarge = $(".appIconLarge");

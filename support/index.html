@@ -17,9 +17,6 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<base target="_blank">
 
-	<title class="pageTitle"></title>
-	<meta name="description" content="A firearm inventory.">
-
 	<link rel="shortcut icon" href="">
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 	<!-- Smart App Banner -->
@@ -31,20 +28,20 @@
 	<link rel="stylesheet" href="/main.css">
 	
 	<!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Support | gunvault.mobi</title>
+<title>Support | GunVault</title>
 <meta name="generator" content="Jekyll v3.10.0" />
 <meta property="og:title" content="Support" />
 <meta property="og:locale" content="en_US" />
-<meta name="description" content="iCloud Sync" />
-<meta property="og:description" content="iCloud Sync" />
+<meta name="description" content="Help articles for the GunVault app." />
+<meta property="og:description" content="Help articles for the GunVault app." />
 <link rel="canonical" href="https://gunvault.mobi/support/" />
 <meta property="og:url" content="https://gunvault.mobi/support/" />
-<meta property="og:site_name" content="gunvault.mobi" />
+<meta property="og:site_name" content="GunVault" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Support" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"iCloud Sync","headline":"Support","url":"https://gunvault.mobi/support/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"Help articles for the GunVault app.","headline":"Support","url":"https://gunvault.mobi/support/"}</script>
 <!-- End Jekyll SEO tag -->
 
 </head>
@@ -67,11 +64,13 @@
 			
 			<div class="divider"></div>
 		</div>
-		<p class="headerName"></p>
+		<p class="headerName">GunVault</p>
 	</div>
 	<nav class="scroll">
 		<ul>
 			
+			
+				
 			
 				
 				<li><a href="/changelog/" target="_self">What's New</a></li>
@@ -121,12 +120,6 @@ $(function() {
 
             // Set favicon
             $('link[rel="shortcut icon"]').attr("href", appInfo.artworkUrl512);
-
-            // Set page title using the iOS app ID if it is not set manually in _config.yml
-            var $pageTitle = $(".pageTitle");
-            if ($.trim($($pageTitle).text()).length == 0) {
-                $($pageTitle).html(appInfo.trackName);
-            }
 
             // Set large app icon using the iOS app ID if it is not set manually in _config.yml
             var $appIconLarge = $(".appIconLarge");
